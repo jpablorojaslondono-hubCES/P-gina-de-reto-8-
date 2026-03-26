@@ -1,0 +1,302 @@
+body{
+    background-color: #F2AB6D;
+}
+header{
+
+    text-align: center;
+    width: 100%;
+    height: auto;
+    background-color: #693D16;
+    border: solid 8px #DBD8D9;
+    color: #0D0D0D;
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 40px;
+    margin-bottom: 25px;
+
+}
+
+h1{
+
+    color: #E0903F;
+}
+
+nav{
+    width: 100%;
+    height: auto;
+    background-color: #8C5535;
+    padding: 26px;
+    border-radius: 12px;
+    margin-bottom:  25px ;
+}
+
+nav ul{
+
+     list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li{
+
+ display: inline;
+ margin: 0 10px;
+font-size: 25px;
+}
+
+nav ul li a{
+
+    text-decoration: none;
+    color: #E0903F;
+    font-weight: bold;
+
+
+}
+
+a:hover{
+
+    background-color: #DBD8D9;
+    border-radius: 10px;
+
+}
+
+main{
+
+width: 100%;
+height: auto;
+background-color: #E0903F;
+border: solid #DBDBD9;
+border-radius: 15px;
+padding: 25px;
+margin-bottom: 10px;
+
+}
+
+.Ini h2 {
+
+    text-align: center;
+    color: #DBDBD9;
+}
+
+.Ini p{
+
+    text-align: center;
+    color: #DBDBD9;
+    padding: 20px;
+    font-weight: bold;
+}
+
+.Ini img {
+    display: block;
+    margin: 0 auto;
+    border: solid #DBDBD9;
+    border-radius: 15px;
+    width: 500px;
+    
+}
+
+.SecEmp h2{
+    border-radius: 20px;
+    color: #683E16;
+    text-align: center;
+    display: block;
+    margin: auto;
+    background-color: #DBDBD9;
+    width: auto;
+    margin-bottom: 50px;
+    font-size: 80px
+    
+}
+
+.SecEmp p{
+
+
+    text-align: center;
+    font-weight: bold;
+    font-size: 35px;
+    width: 100%;
+    height: auto;
+    background-color: #DBDBD9;
+    border-radius: 20px;
+    border-bottom-style: groove;
+    border-bottom-color: #693D16;
+
+
+}
+
+.mainservi h2{
+
+    text-align: center;
+    color: #683E16;
+    
+    width: 300px;
+    background-color: #FABB6E;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+    font-size: 60px;
+}
+
+.servisec{
+
+margin-top: 35px;
+
+}
+
+.mainservi .servisec .servi img{
+
+display: block;
+
+margin: 10px auto;
+
+width: 150px;
+
+border-radius: 15px;
+
+
+}
+
+.mainservi .servisec .servi h3{
+
+    display: block;
+    width: 150px;
+    margin: auto;
+    font-size: 20px;
+    background-color: #683E16;
+    padding: 15px;
+    color: #DBDBD9;
+    border-radius: 15px;
+    margin-bottom: 15px;
+
+}
+
+.mainservi .servisec .servi p{
+
+    display: block;
+    width: 150px;
+    margin: auto;
+    font-size: 15px;
+    background-color: #683E16;
+    padding: 15px;
+    color: #DBDBD9;
+    border-radius: 15px;
+    
+}
+
+
+
+.servi h3 {
+
+    text-align: center;
+    color: #683E16;
+}
+
+.servi p{
+
+    text-align: center;
+    font-weight: bold;
+    color: #DBDBD9;
+}
+
+
+.Gale h2 {
+
+text-align: center;
+color: #DBDBD9;
+padding: 10px;
+margin: auto;
+
+}
+
+.Gale table tr td {
+   padding: 25px;
+    
+
+}
+
+.Gale table tr td img{
+
+    border-radius: 20px;
+
+}
+
+.Gale table{
+
+margin: auto;
+
+}   
+
+
+
+    .conta form {
+            width: 300px;
+            margin: auto;
+            text-align: left;
+        }
+
+
+        .conta form input, textarea {
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 12px;
+            border-radius: 15px;
+            
+            
+        }
+
+        .conta form button {
+            background-color: #945F35;
+            color: black;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            width: 100%;
+            border-radius: 15px;
+        }
+
+        .conta h2{
+
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .Direc{
+
+            width: 150px;
+            background-color: #FABB6E;
+            text-align: center;
+            border: solid #945F35;
+            border-radius: 15px;
+            margin-right: auto;
+        }
+
+
+
+
+
+    footer{
+
+    
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    margin: auto;
+    
+    }
+
+    footer ul{
+
+    list-style: none;
+
+
+    }
+
+    footer ul li{
+
+    display: inline;
+
+    margin: 0 10px;
+
+    }
+
